@@ -10,5 +10,7 @@ app.py (code):
 Docker file:
 ![image](https://github.com/user-attachments/assets/29777ab1-d605-47d0-b41e-ae6bdcde5bfc)
 
+Docker:
+![image](https://github.com/user-attachments/assets/a15f8c70-f348-473b-822f-97eed98e2ffd)
 
 
