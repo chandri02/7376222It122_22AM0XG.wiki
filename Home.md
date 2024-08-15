@@ -25,6 +25,7 @@ Docker images:
 ![image](https://github.com/user-attachments/assets/0d4359a4-4f87-47bf-902f-62ff2bc07b87)
 
 Docker ps:
+
 ![Screenshot 2024-08-13 093136](https://github.com/user-attachments/assets/ff6ab8e4-3f7d-40a2-bfad-f46e204c6b55)
 
 Docker ps-a
@@ -48,7 +49,7 @@ Docker prune:
 Docker pull sarveshsekar image:
 ![Screenshot 2024-08-13 100729](https://github.com/user-attachments/assets/fe34f4dd-64e8-4f60-ab7c-0f1e8d8b5664)
 
-Docker compose-ps
+Docker compose-ps:
 ![Screenshot 2024-08-13 143524](https://github.com/user-attachments/assets/ab0ce5d8-af81-438d-b43d-3b7e8a40c824)
 
 
@@ -56,6 +57,7 @@ Docker compose up-d
 ![Screenshot 2024-08-13 143706](https://github.com/user-attachments/assets/9b53f534-f09c-498e-babb-0c2df5daa0a4)
 
 dir:
+
 ![Screenshot 2024-08-13 092753](https://github.com/user-attachments/assets/3dcbd4e1-a07b-4c2c-8864-c2de3edbc045)
 
  Docker pull:
