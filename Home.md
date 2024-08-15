@@ -7,9 +7,11 @@ Docker info:
 ![Screenshot 2024-08-12 120915](https://github.com/user-attachments/assets/9f431421-2b5a-4571-b4af-9324e5c16805)
 
 Docker login:
+
 ![Screenshot 2024-08-12 121057](https://github.com/user-attachments/assets/f3b58844-d0f1-4802-a28c-d8a9cf31e862)
 
 Docker logout:
+
 ![image](https://github.com/user-attachments/assets/7fa2d319-908f-40f2-8deb-42ad7d74e7ac)
 
 Docker search nginx:
@@ -22,6 +24,7 @@ Docker pull ngnix:
 ![image](https://github.com/user-attachments/assets/9da07e87-dc8f-4a9c-8d3b-4a930656a798)
 
 Docker images:
+
 ![image](https://github.com/user-attachments/assets/0d4359a4-4f87-47bf-902f-62ff2bc07b87)
 
 Docker ps:
@@ -38,12 +41,14 @@ Docker save:
 ![Screenshot 2024-08-13 092543](https://github.com/user-attachments/assets/49cd9108-85c4-4569-92d8-13bff78fcd3f)
 
 Docker load:
+
 ![Screenshot 2024-08-13 093917](https://github.com/user-attachments/assets/482bc1ec-f7c7-4257-80ed-548af6bc83a0)
 
 Docker rename:
 ![Screenshot 2024-08-13 095011](https://github.com/user-attachments/assets/778d451a-b3b3-4762-9140-f6aed81f6cc1)
 
 Docker prune:
+
 ![Screenshot 2024-08-13 095124](https://github.com/user-attachments/assets/591fc51f-4093-421e-93d6-e1c13478b7d3)
 
 Docker pull sarveshsekar image:
