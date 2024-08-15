@@ -77,7 +77,6 @@ dir:
 ![Screenshot 2024-08-12 201405](https://github.com/user-attachments/assets/e7ec5d29-7e3f-4e66-b2ce-b3cc3d54644a)
 
 Docker run:
-
 ![Screenshot 2024-08-12 201548](https://github.com/user-attachments/assets/a21cf5a1-6bb3-478d-9957-16778a0d1064)
 
 
